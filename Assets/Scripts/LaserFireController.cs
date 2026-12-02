@@ -22,7 +22,7 @@ public class LaserFireController : MonoBehaviour
 
     private void Fire()
     {
-        GameObject laser = Instantiate(_laserPrefab, transform.position + Vector3.right, Quaternion.Euler(0, 0, 90));
+        GameObject laser = Instantiate(_laserPrefab, transform.position, Quaternion.Euler(0, 0, 90));
         laser.GetComponent<Rigidbody>().linearVelocity = Vector3.right * _laserSpeed;
         
         _fireCooldownTimer = 0f;
